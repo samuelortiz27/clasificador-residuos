@@ -34,7 +34,7 @@ class_mapping = {
 col1, col2 = st.columns([1, 4])
 
 with col1:
-    st.image("D:/Documents/app_clasificador/contenedores/logo_u.jpg", width=180)  # Ruta del logo de la U
+    st.image("contenedores/logo_u.jpg", width=180)  # Ruta del logo de la U
 
 with col2:
     st.markdown(
@@ -51,7 +51,7 @@ st.write("---")  # Separador
 st.write("Sube una imagen y el modelo predecirá si es **Reciclable**, **Orgánico** o **No reciclable**.")
 
 # Mostrar imagen general al inicio
-st.image(r"D:\Documents\app_clasificador\contenedores\contenedores_generales.jpg",
+st.image(r"contenedores\contenedores_generales.jpg",
             caption="Contenedores de separación",
             use_container_width=True)
 
@@ -91,19 +91,19 @@ if uploaded_file is not None:
     if reciclaje_status == "Reciclable":
         col1, col2, col3 = st.columns([1,2,1])
         with col2:
-            st.image("D:/Documents/app_clasificador/contenedores/contenedor_reciclable.jpg",
+            st.image("contenedores/contenedor_reciclable.jpg",
                     caption="Contenedor Blanco - Reciclables", width=250)
 
     elif reciclaje_status == "Orgánico":
         col1, col2, col3 = st.columns([1,2,1])
         with col2:
-            st.image("D:/Documents/app_clasificador/contenedores/contenedor_organico.jpg",
+            st.image("contenedores/contenedor_organico.jpg",
                     caption="Contenedor Verde - Orgánicos", width=250)
 
     elif reciclaje_status == "No reciclable":
         col1, col2, col3 = st.columns([1,2,1])
         with col2:
-            st.image("D:/Documents/app_clasificador/contenedores/contenedor_no_reciclable.jpg",
+            st.image("contenedores/contenedor_no_reciclable.jpg",
                     caption="Contenedor Negro - No reciclables", width=250)
 
 
