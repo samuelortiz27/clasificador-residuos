@@ -51,7 +51,7 @@ st.write("---")  # Separador
 st.write("Sube una imagen y el modelo predecirá si es **Reciclable**, **Orgánico** o **No reciclable**.")
 
 # Mostrar imagen general al inicio
-st.image(r"contenedores\contenedores_generales.jpg",
+st.image("contenedores/contenedores_generales.jpg",
             caption="Contenedores de separación",
             use_container_width=True)
 
